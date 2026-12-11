@@ -1,7 +1,7 @@
 {
-  "name": "dafis-solutions-mobile",
+  "name": "hamzi-solutions-mobile",
   "version": "1.0.0",
-  "description": "DAFIS SOLUTIONS - Application Mobile de Facturation et Gestion",
+  "description": "HAMZI SOLUTIONS - Application Mobile de Facturation et Gestion",
   "scripts": {
     "android:init": "npx cap add android",
     "android:sync": "npx cap sync android",
