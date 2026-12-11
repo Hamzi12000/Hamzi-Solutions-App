@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dafis-solutions-v2';
+const CACHE_NAME = 'HAMZI-solutions-v2';
 const CORE_ASSETS = [
   './',
   './index.html',
