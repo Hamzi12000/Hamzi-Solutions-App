@@ -1,7 +1,7 @@
 {
-  "name": "DAFIS SOLUTIONS - Facture",
-  "short_name": "DAFIS",
-  "description": "Application de facturation DAFIS SOLUTIONS",
+  "name": "HAMZI SOLUTIONS - Facture",
+  "short_name": "HAMZI",
+  "description": "Application de facturation HAMZI SOLUTIONS",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
