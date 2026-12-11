@@ -1,6 +1,6 @@
 {
-  "appId": "dz.dafissolutions.facture",
-  "appName": "DAFIS Solutions",
+  "appId": "dz.HAMZIsolutions.facture",
+  "appName": "HAMZI Solutions",
   "webDir": "www",
   "bundledWebRuntime": false,
   "server": {
